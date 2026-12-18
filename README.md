@@ -17,4 +17,4 @@ Engineering student in Mathematics and Systems Engineering at École Hassania de
 
 #### Also
 
-President of the Hassania IT Club at EHTP since July 2026. Training cell of Hassania Junior Entreprise.
+President of the Hassania IT Club at EHTP since July 2026.
